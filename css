@@ -1,0 +1,41 @@
+Body background color & universal font *
+body {
+    background-color: #f0f4f8; /* brand light blue */
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+Headings use Montserrat (strong brand signal) */
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1 size & weight (assignment requirement) */
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+Reusable primary button */
+.btn-primary {
+    display: inline-block;
+    padding: 0.75em 1.25em;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+iframe {
+    max-width: 100%;
+    border: 0;
+}
